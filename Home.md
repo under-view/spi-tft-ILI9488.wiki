@@ -7,4 +7,5 @@ Home to information about the ILI9488 Driver Chip based SPI TFT Displays.
 * https://armbedded.taskit.de/node/318
 * https://docs.kernel.org/spi/spi-summary.html
 * https://www.kernel.org/doc/html/v5.19/driver-api/spi.html
+* https://www.konsulko.com/yaml-and-device-tree
 
